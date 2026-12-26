@@ -6,6 +6,6 @@ Software Engineer based in San Francisco, working at the intersection of autonom
 - 🧠 Interested in AI safety, high-performance computing, and intelligent machines.
 - 🤝 Open to collaborating on ambitious open-source projects and startup ideas.
 
-### Connect
+---
 
-[LinkedIn](https://www.linkedin.com/in/farnamadelkhani/)
+📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/farnamadelkhani/) 
