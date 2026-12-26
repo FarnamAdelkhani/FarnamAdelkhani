@@ -1,7 +1,11 @@
-### Hi there 👋  
+## Hi, I'm Farnam 👋
 
-- 🔭 I’m currently working on ... autonomous vehicle and automation stuff.  
-- 🤝 I’m looking to collaborate on ... open-source projects and startup ideas.  
-- 📫 Reach out to me via: ... [Linkedin](https://www.linkedin.com/in/farnamadelkhani/) or email.
-- Founder at the Ai Society: [sjsuAi.org](https://sjsuai.org/)  
---
+Software Engineer based in San Francisco, working at the intersection of autonomous systems, embedded software, and artificial intelligence.
+
+- 🔭 Currently exploring robotics, computer vision, and FPGA-accelerated computing.
+- 🧠 Interested in AI safety, high-performance computing, and intelligent machines.
+- 🤝 Open to collaborating on ambitious open-source projects and startup ideas.
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/farnamadelkhani/)
